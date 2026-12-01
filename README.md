@@ -1,4 +1,4 @@
-# policyengine-gateway
+# stirlingshire-policyengine-gateway
 
 A small HTTP wrapper (`app.py`, Flask under gunicorn) over PolicyEngine's **unmodified**
 [`policyengine-us`](https://pypi.org/project/policyengine-us/) and
@@ -129,5 +129,5 @@ python3.13 -m venv .venv && .venv/bin/pip install -r requirements.txt pytest==9.
 ```
 
 - New PolicyEngine version: bump the pins in `requirements.txt`, run the tests, push to `main`,
-  deploy the new `ghcr.io/stirlingshire/policyengine-gateway:sha-<commit>` image.
+  deploy the new `ghcr.io/stirlingshire/stirlingshire-policyengine-gateway:sha-<commit>` image.
 - Verify any deployment: `./smoke-test.sh <base-url> <api-key>`.
