@@ -44,5 +44,5 @@ jobs:
             GIT_SHA=${{ github.sha }}
             BUILD_ID=${{ github.run_id }}
           tags: |
-            ghcr.io/gsvam/policyengine-gateway:sha-${{ github.sha }}
-            ghcr.io/gsvam/policyengine-gateway:latest
+            ghcr.io/stirlingshire/policyengine-gateway:sha-${{ github.sha }}
+            ghcr.io/stirlingshire/policyengine-gateway:latest
